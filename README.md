@@ -1,6 +1,6 @@
 # Rollout movies
 
-Supplement to an anonymous submission. Each movie shows the simulation (truth) beside the forecasts of models finetuned on 16 trajectories, for the test trajectories in the two appendix figures. The curves give the error (VRMSE) of the field shown. Click a movie for the full-quality version (mp4).
+Each movie shows the simulation (truth) beside the forecasts of models finetuned on 16 trajectories, for the test trajectories in the two appendix figures. The curves give the error (VRMSE) of the field shown. Click a movie for the full-quality version (mp4).
 
 ## miniWalrus
 
